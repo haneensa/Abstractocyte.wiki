@@ -1,1 +1,5 @@
-todo
+This section explains the preprocessing steps needed for the input data of this framework. 
+Abstractocyte depends on three input files. 
+1. The first file uses an XML format storing the set of data needed for mesh and skeleton rendering with the mapping between them that is required for the interpolation of the abstraction levels. 
+2. The second input file includes metadata of the input dataset which has contextual information regarding anatomical objects the data contains. An example of the metadata includes the function of each object (ex. inhibitory, excitatory), synapses and parent-child relationship information. 
+3. The third input file is needed for the 3D visual proximity analysis. The file consists of the binary segmentation stacks where the structure of interest (e.g. astrocyte, astrocytic mitochondria, or glycogen granules structures) is encoded with a value of one, otherwise with a value of zero.
