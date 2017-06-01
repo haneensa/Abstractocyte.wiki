@@ -1,7 +1,7 @@
-** Wiki **
+**Wiki**
 
 * [Home](https://github.com/haneensa/Abstractocyte/wiki) 
 
-** Data Preprocessing **
+**Data Preprocessing**
 
 * [Input Files](https://github.com/haneensa/Abstractocyte/wiki/Data-Preprocessing)
