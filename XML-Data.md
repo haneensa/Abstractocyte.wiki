@@ -1,1 +1,1 @@
-how xml data is generated and what it contains
+The main input file uses an XML format storing the set of data needed for mesh and skeleton rendering with the mapping between them that is required for the interpolation of the abstraction levels. Additional data encoded in the file includes the center of the object, and its volume
