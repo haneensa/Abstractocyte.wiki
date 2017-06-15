@@ -1,0 +1,1 @@
+how binary segmentation stack is generated for proximity analysis
