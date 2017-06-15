@@ -9,4 +9,5 @@ Alternatively, a GPU-based framework, which can be found [here](https://github.c
 
 ### Reference
 [1] V. Group et al., “Avizo version 9.0,” Visual Science Group, 2017.
+
 [2] Bertrand, Gilles, and Michel Couprie. "Isthmus based parallel and symmetric 3D thinning algorithms." Graphical Models 80 (2015): 1-15.
