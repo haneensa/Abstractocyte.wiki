@@ -1,1 +1,2 @@
-how binary segmentation stack is generated for proximity analysis
+Binary Segmentation Stack is needed for the 3D visual proximity analysis. The file consists of the binary segmentation stack  where the structure of interest (e.g. astrocyte, astrocytic mitochondria, or glycogen
+granules structures) is encoded with a value of one, otherwise with a value of zero. This file is then converted into a single raw file using ImageJ.
