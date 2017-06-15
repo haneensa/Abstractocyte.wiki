@@ -1,1 +1,2 @@
-what the metadata contain
+This input file includes metadata of the input dataset which has contextual information regarding anatomical objects the data contains. An example of the metadata includes the function of each object (ex. inhibitory, excitatory),
+synapses and parent-child relationship information.
