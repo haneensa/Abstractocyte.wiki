@@ -1,4 +1,4 @@
-This input file includes metadata of the input dataset which has contextual information regarding anatomical objects the data contains. An example of the metadata includes the function of each object (ex. inhibitory, excitatory),
+This input file includes metadata with hvgx extension of the input dataset which has contextual information regarding anatomical objects the data contains. An example of the metadata includes the function of each object (ex. inhibitory, excitatory),
 synapses and parent-child relationship information.
 
 The following describe the required metadata format for Abstractocyte:
