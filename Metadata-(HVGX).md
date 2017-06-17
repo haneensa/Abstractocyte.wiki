@@ -22,9 +22,9 @@ The following describe the required metadata format for Abstractocyte:
    
    sy, id, vol_node_id, abs_edge_id, axon_id, dendrite_id, spine_id, bouton_id, name
  
-* **gl: glia metadata**
+* **glia metadata**
     
-   id, name
+   gl, id, name
  
 * **segmentation metadata**
     
