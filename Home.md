@@ -1,3 +1,1 @@
 Welcome to the Abstractocyte wiki!
-
-Work in progress...
